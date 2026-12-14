@@ -13,5 +13,5 @@ LinkedIn & X Social Scheduler is the ChatGPT app for Chime Scheduler. Ask ChatGP
 ## Links
 
 - ChatGPT app: <https://chatgpt.com/plugins/plugin_asdk_app_6ad9732099fc8191bdcc2e78f639a707>
-- Website: <https://schedule.getchime.co/?utm_source=chatgpt-apps-ever-works&utm_medium=directory&utm_campaign=scheduler_listings>
-- How it works in ChatGPT: <https://schedule.getchime.co/works-with/chatgpt?utm_source=chatgpt-apps-ever-works&utm_medium=directory&utm_campaign=scheduler_listings>
+- Website: <https://schedule.getchime.co/>
+- How it works in ChatGPT: <https://schedule.getchime.co/works-with/chatgpt>
