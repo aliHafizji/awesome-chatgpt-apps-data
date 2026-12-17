@@ -1,0 +1,32 @@
+name: Hitsteps Web Analytics
+description: >-
+  Hitsteps Web Analytics is a ChatGPT app for privacy-aware website analytics:
+  traffic, acquisition, content, conversions, behavior, realtime activity and
+  uptime, plus management of websites, goals, campaigns, Segments,
+  Funnels, Mentions, alerts, uptime workflows and customer chats.
+source_url: https://chatgpt.com/plugins/plugin_asdk_app_6a6b4e355c808191817899554ccc43d4
+category: Community Apps
+tags:
+  - Analytics
+  - Marketing Analytics
+featured: false
+markdown: |-
+  ## Overview
+
+  Hitsteps Web Analytics is the ChatGPT app for Hitsteps, a privacy-aware website analytics platform. Ask ChatGPT about your traffic, acquisition, content, conversions, behavior, realtime activity and uptime, and manage websites, goals, campaigns, Segments, Funnels, Mentions, alerts, uptime workflows and customer chats from the chat.
+
+  ## Features
+
+  - Analyze privacy-aware website traffic: acquisition, content, conversions and behavior
+  - See which pages, campaigns, search engines, referrers, social networks and AI assistants drove your traffic
+  - Compare performance with the previous week and explain the biggest changes
+  - Check tracking and uptime health, with anomalies and conversion issues highlighted
+  - Realtime activity, goals, funnels, Segments, Mentions, alerts, uptime workflows and customer chats
+  - Connects through the hosted MCP server at <https://www.hitsteps.com/mcp/>
+
+  ## Links
+
+  - ChatGPT app: <https://chatgpt.com/plugins/plugin_asdk_app_6a6b4e355c808191817899554ccc43d4>
+  - Website: <https://www.hitsteps.com/>
+  - MCP setup guide: <https://www.hitsteps.com/plugin/?type=mcp>
+updated_at: 2026-12-17 01:45
