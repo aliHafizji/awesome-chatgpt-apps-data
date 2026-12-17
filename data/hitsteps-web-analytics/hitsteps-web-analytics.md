@@ -1,6 +1,6 @@
 ## Overview
 
-Hitsteps Web Analytics is the ChatGPT app for Hitsteps, a privacy-aware website analytics platform. Ask ChatGPT about your traffic, acquisition, content, conversions, behavior, realtime activity and uptime, and safely manage websites, goals, campaigns, Segments, Funnels, Mentions, alerts, uptime workflows and customer chats from the chat.
+Hitsteps Web Analytics is the ChatGPT app for Hitsteps, a privacy-aware website analytics platform. Ask ChatGPT about your traffic, acquisition, content, conversions, behavior, realtime activity and uptime, and manage websites, goals, campaigns, Segments, Funnels, Mentions, alerts, uptime workflows and customer chats from the chat.
 
 ## Features
 
